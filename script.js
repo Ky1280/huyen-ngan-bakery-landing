@@ -322,8 +322,8 @@ function processMessage(input) {
         // === Đặt hàng ===
         else if (matchAny(input, ['đặt hàng', 'đặt', 'order', 'mua'])) {
             addBotMessage('📞 <strong>Để đặt hàng, bạn có thể liên hệ:</strong><br><br>' +
-                '📞 Hotline: <strong>090 123 4567</strong><br>' +
-                '💬 Zalo: 090 123 4567<br>' +
+                '📞 Hotline: <strong>0917 551 111</strong><br>' +
+                '💬 Zalo: 0917 551 111<br>' +
                 '📱 Facebook: Huyền Ngân Bakery<br><br>' +
                 '🙏 Huyền Ngân cảm ơn bạn — ân nhân của chúng mình! Chúng mình sẽ tư vấn và phục vụ bạn tận tâm nhất ❤️');
             showQuickReplies([
@@ -335,8 +335,8 @@ function processMessage(input) {
         // === Giờ mở cửa ===
         else if (matchAny(input, ['giờ', 'mở cửa', 'giờ mở', 'thời gian', 'khi nào'])) {
             addBotMessage('⏰ <strong>Giờ mở cửa:</strong><br><br>' +
-                '🕐 Thứ 2 – Chủ nhật: <strong>6:00 — 21:00</strong><br><br>' +
-                '📍 Địa chỉ: 123 Đường Nguyễn Huệ, Quận 1, TP.HCM<br><br>' +
+                '🕐 Thứ 2 – Chủ nhật: <strong>6:00 — 22:30</strong><br><br>' +
+                '📍 Hệ thống Cửa hàng:<br>- 17-19 Đinh Công Tráng, TP. Thanh Hoá<br>- 36-41 Lê Lợi, Hà Đông, Hà Nội<br><br>' +
                 '💛 Huyền Ngân rất vui được phục vụ bạn ạ!');
             showQuickReplies([
                 { text: '🚚 Giao hàng', value: 'giao hàng' },
@@ -347,12 +347,12 @@ function processMessage(input) {
         // === Giao hàng ===
         else if (matchAny(input, ['giao hàng', 'ship', 'delivery', 'giao'])) {
             addBotMessage('🚚 <strong>Dịch vụ giao hàng:</strong><br><br>' +
-                '✅ Giao hàng nội thành TP.HCM<br>' +
+                '✅ Giao hàng nội thành Thanh Hoá & Hà Nội<br>' +
                 '✅ Gói cẩn thận, đảm bảo nguyên vẹn<br>' +
                 '✅ Giao đúng giờ cam kết — vì đó là "lời chúc" của bạn!<br><br>' +
                 '💰 Phí giao hàng: 20.000₫ – 40.000₫ tùy khoảng cách<br>' +
                 '🎁 MIỄN PHÍ giao cho đơn từ 500.000₫<br><br>' +
-                '📞 Gọi <strong>090 123 4567</strong> để đặt giao!');
+                '📞 Gọi <strong>0917 551 111</strong> để đặt giao!');
             showQuickReplies([
                 { text: '📞 Đặt hàng', value: 'đặt hàng' },
                 { text: '◀ Quay lại', value: 'menu' }
@@ -367,7 +367,7 @@ function processMessage(input) {
                 '🥐 Croissant: 35.000₫/cái<br>' +
                 '🍪 Cookies: từ 20.000₫/cái<br>' +
                 '📦 Hộp quà: từ 250.000₫<br><br>' +
-                '📞 Liên hệ <strong>090 123 4567</strong> để biết giá chính xác theo size và yêu cầu riêng!');
+                '📞 Liên hệ <strong>0917 551 111</strong> để biết giá chính xác theo size và yêu cầu riêng!');
             showQuickReplies([
                 { text: '📞 Đặt hàng', value: 'đặt hàng' },
                 { text: '◀ Quay lại', value: 'menu' }
@@ -380,7 +380,7 @@ function processMessage(input) {
                 '✅ Thiết kế hộp quà riêng theo yêu cầu<br>' +
                 '✅ Số lượng lớn — giá ưu đãi<br>' +
                 '✅ Phù hợp: Tết, Trung thu, kỷ niệm, sự kiện<br><br>' +
-                '📞 Liên hệ <strong>090 123 4567</strong> để được tư vấn!');
+                '📞 Liên hệ <strong>0917 551 111</strong> để được tư vấn!');
             showQuickReplies([
                 { text: '📞 Liên hệ', value: 'đặt hàng' },
                 { text: '◀ Quay lại', value: 'menu' }
@@ -400,7 +400,7 @@ function processMessage(input) {
         // === Default ===
         else {
             addBotMessage('Cảm ơn bạn đã nhắn tin! 🙏 Để được tư vấn chi tiết hơn, bạn vui lòng:<br><br>' +
-                '📞 Gọi: <strong>090 123 4567</strong><br>' +
+                '📞 Gọi: <strong>0917 551 111</strong><br>' +
                 '💬 Hoặc chọn một trong các mục bên dưới:');
             showMainMenu();
         }
